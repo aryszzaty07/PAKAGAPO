@@ -1,0 +1,6 @@
+{
+  "name": "CampusEdit",
+  "description": "Daily university student outfit stylist tailored to weather, personal style, and campus dress codes, with a personal lookbook and 5% partner discounts at Panda Eyes and Brands Outlet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
